@@ -218,27 +218,27 @@ Stego Image + Passphrase
 
 ```
 ┌─────────────────────────────────────────┐
-│         Trusted Environment              │
+│         Trusted Environment             │
 │  ┌─────────────────────────────────┐    │
 │  │    StegVault Process            │    │
 │  │  • Encryption                   │    │
 │  │  • Decryption                   │    │
 │  │  • Key derivation               │    │
 │  └─────────────────────────────────┘    │
-│                                          │
-│  Secrets exist only in memory            │
+│                                         │
+│  Secrets exist only in memory           │
 └─────────────────────────────────────────┘
                   │
                   │ Encrypted payload only
                   ▼
 ┌─────────────────────────────────────────┐
-│       Untrusted Environment              │
-│  • File system                           │
-│  • Network                               │
-│  • Cloud storage                         │
-│  • External media                        │
-│                                          │
-│  Only encrypted data exposed             │
+│       Untrusted Environment             │
+│  • File system                          │
+│  • Network                              │
+│  • Cloud storage                        │
+│  • External media                       │
+│                                         │
+│  Only encrypted data exposed            │
 └─────────────────────────────────────────┘
 ```
 

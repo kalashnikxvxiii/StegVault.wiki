@@ -34,7 +34,7 @@ This document provides a technical overview of StegVault's architecture.
 │  │  └──────────────────────────────┘            │          │
 │  │                                              │          │
 │  └──────────────────────────────────────────────┘          │
-│         │              │             │                     │
+│         │             │              │                     │
 │  ┌──────▼──────┐ ┌────▼─────┐ ┌──────▼──────┐              │
 │  │   PyNaCl    │ │  Pillow  │ │   argon2    │              │
 │  │ (libsodium) │ │  (PIL)   │ │   -cffi     │              │

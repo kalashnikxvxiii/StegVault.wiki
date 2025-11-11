@@ -239,7 +239,7 @@ decrypted = decrypt_data(
 )
 ```
 
-See [API Reference](API-Reference.md) for complete documentation.
+See [API Reference](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference) for complete documentation.
 
 ## Adding New Features
 
@@ -401,7 +401,7 @@ git push && git push --tags
 
 ## Contributing Guidelines
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) for full guidelines.
+See [CONTRIBUTING.md](https://github.com/kalashnikxvxiii-collab/StegVault/blob/main/CONTRIBUTING.md) for full guidelines.
 
 ### Pull Request Process
 
@@ -435,10 +435,10 @@ test(crypto): add edge case tests for KDF
 
 ## Resources
 
-- [Architecture Overview](Architecture-Overview.md)
-- [API Reference](API-Reference.md)
-- [Testing Guide](Testing-Guide.md)
-- [Security Best Practices](Security-Best-Practices.md)
+- [Architecture Overview](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Architecture-Overview)
+- [API Reference](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference)
+- [Testing Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Testing-Guide)
+- [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
 
 ## Getting Help
 
@@ -447,7 +447,7 @@ test(crypto): add edge case tests for KDF
 
 ## Next Steps
 
-- Review [API Reference](API-Reference.md)
-- Read [Testing Guide](Testing-Guide.md)
-- Check [Architecture Overview](Architecture-Overview.md)
-- See [Contributing Guidelines](../CONTRIBUTING.md)
+- Review [API Reference](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference)
+- Read [Testing Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Testing-Guide)
+- Check [Architecture Overview](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Architecture-Overview)
+- See [Contributing Guidelines](https://github.com/kalashnikxvxiii-collab/StegVault/blob/main/CONTRIBUTING.md)

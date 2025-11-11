@@ -273,7 +273,7 @@ After creating backup:
 
 ## Next Steps
 
-- Learn about [Restoring Passwords](Restoring-Passwords.md)
-- Read [Choosing Cover Images](Choosing-Cover-Images.md)
-- Review [Security Best Practices](Security-Best-Practices.md)
-- Understand [Known Limitations](Known-Limitations.md)
+- Learn about [Restoring Passwords](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Restoring-Passwords)
+- Read [Choosing Cover Images](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Choosing-Cover-Images)
+- Review [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
+- Understand [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Known-Limitations)

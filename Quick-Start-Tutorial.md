@@ -2,7 +2,7 @@ Get started with StegVault in 5 minutes! This tutorial walks you through creatin
 
 ## Prerequisites
 
-- StegVault installed (see [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
+- StegVault installed (see [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide))
 - A PNG or JPEG image file
 - Basic command-line familiarity
 

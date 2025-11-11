@@ -46,7 +46,7 @@ Available: 75 bytes
 stegvault check -i your_image.png  # Check capacity first
 ```
 
-**See**: [Choosing Cover Images](Choosing-Cover-Images.md#minimum-requirements)
+**See**: [Choosing Cover Images](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Choosing-Cover-Images#minimum-requirements)
 
 ---
 
@@ -72,7 +72,7 @@ Found: [random bytes]
 # Try backup from different storage location
 ```
 
-**See**: [Troubleshooting](Troubleshooting.md#invalid-magic-header)
+**See**: [Troubleshooting](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting#invalid-magic-header)
 
 ---
 
@@ -177,7 +177,7 @@ pip install PyNaCl
 pip install -e .
 ```
 
-**See**: [Installation Guide](Installation-Guide.md#dependency-information)
+**See**: [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide#dependency-information)
 
 ---
 
@@ -199,7 +199,7 @@ pip install -e .
 stegvault --version
 ```
 
-**See**: [Installation Guide](Installation-Guide.md)
+**See**: [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
 
 ---
 
@@ -267,7 +267,7 @@ Continue anyway? [y/N]:
 # Example: "Correct-Horse-Battery-Staple-92!"
 ```
 
-**See**: [Security Best Practices](Security-Best-Practices.md#passphrase-guidelines)
+**See**: [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices#passphrase-guidelines)
 
 ---
 
@@ -290,7 +290,7 @@ convert photo.jpg photo.png
 stegvault backup -i photo.png -o backup.png
 ```
 
-**See**: [Choosing Cover Images](Choosing-Cover-Images.md#format-selection)
+**See**: [Choosing Cover Images](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Choosing-Cover-Images#format-selection)
 
 ---
 
@@ -473,8 +473,8 @@ Include:
 ### Where to Report
 
 - **Bugs**: GitHub Issues
-- **Security**: See [Vulnerability Disclosure](Vulnerability-Disclosure.md)
-- **Questions**: GitHub Discussions or [FAQ](FAQ.md)
+- **Security**: See [Vulnerability Disclosure](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Vulnerability-Disclosure)
+- **Questions**: GitHub Discussions or [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
 
 ### Issue Template
 
@@ -520,7 +520,7 @@ stegvault backup -i cover.png -o backup.png
 
 ## Next Steps
 
-- Full solutions: [Troubleshooting Guide](Troubleshooting.md)
-- Common questions: [FAQ](FAQ.md)
-- Installation help: [Installation Guide](Installation-Guide.md)
-- Usage help: [Quick Start Tutorial](Quick-Start-Tutorial.md)
+- Full solutions: [Troubleshooting Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting)
+- Common questions: [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
+- Installation help: [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
+- Usage help: [Quick Start Tutorial](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Quick-Start-Tutorial)

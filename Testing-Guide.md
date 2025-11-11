@@ -419,6 +419,6 @@ pytest --durations=10
 
 ## Next Steps
 
-- Read [Developer Guide](Developer-Guide.md)
-- Review [API Reference](API-Reference.md)
-- Check [Contributing Guidelines](../CONTRIBUTING.md)
+- Read [Developer Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Developer-Guide)
+- Review [API Reference](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference)
+- Check [Contributing Guidelines](https://github.com/kalashnikxvxiii-collab/StegVault/blob/main/CONTRIBUTING.md)

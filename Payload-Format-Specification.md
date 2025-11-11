@@ -14,14 +14,14 @@ Binary format specification for StegVault embedded payloads.
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│ Offset │ Size │ Field            │ Type     │ Endian   │
-├────────┼──────┼──────────────────┼──────────┼──────────┤
-│ 0      │ 4    │ Magic Header     │ bytes    │ N/A      │
-│ 4      │ 16   │ Salt             │ bytes    │ N/A      │
-│ 20     │ 24   │ Nonce            │ bytes    │ N/A      │
-│ 44     │ 4    │ Ciphertext Len   │ uint32   │ Big      │
-│ 48     │ N    │ Ciphertext       │ bytes    │ N/A      │
-│ 48+N   │ 16   │ AEAD Tag         │ bytes    │ N/A      │
+│ Offset │ Size │ Field            │ Type     │ Endian    │
+├────────┼──────┼──────────────────┼──────────┼───────────┤
+│ 0      │ 4    │ Magic Header     │ bytes    │ N/A       │
+│ 4      │ 16   │ Salt             │ bytes    │ N/A       │
+│ 20     │ 24   │ Nonce            │ bytes    │ N/A       │
+│ 44     │ 4    │ Ciphertext Len   │ uint32   │ Big       │
+│ 48     │ N    │ Ciphertext       │ bytes    │ N/A       │
+│ 48+N   │ 16   │ AEAD Tag         │ bytes    │ N/A       │
 └─────────────────────────────────────────────────────────┘
 
 Total Size: 64 + N bytes

@@ -269,7 +269,7 @@ stegvault backup -i cover.png -o backup.png 2>&1 | tee backup.log
 
 ## Next Steps
 
-- Learn about [Creating Backups](Creating-Backups.md) in detail
-- Read about [Restoring Passwords](Restoring-Passwords.md)
-- Understand [Security Best Practices](Security-Best-Practices.md)
-- Review [Troubleshooting Guide](Troubleshooting.md) for common issues
+- Learn about [Creating Backups](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Creating-Backups) in detail
+- Read about [Restoring Passwords](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Restoring-Passwords)
+- Understand [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
+- Review [Troubleshooting Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting) for common issues

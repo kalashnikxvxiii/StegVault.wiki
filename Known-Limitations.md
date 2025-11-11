@@ -374,7 +374,7 @@ Some limitations are by design:
 
 ## Future Improvements
 
-See [ROADMAP.md](../ROADMAP.md) for planned enhancements:
+See [ROADMAP.md](https://github.com/kalashnikxvxiii-collab/StegVault/blob/main/ROADMAP.md) for planned enhancements:
 
 - GUI application
 - Post-quantum cryptography

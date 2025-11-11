@@ -27,7 +27,7 @@ Yes, with proper usage:
 - Encryption protects your password even if backup image is captured
 - **Critical**: You must use a strong passphrase (16+ characters)
 
-See [Security Model](Security-Model.md) for detailed analysis.
+See [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model) for detailed analysis.
 
 ---
 
@@ -172,7 +172,7 @@ Test periodically (monthly recommended) to catch corruption early.
 - **KDF**: Argon2id
 - **Library**: libsodium (via PyNaCl)
 
-See [Cryptography Details](Cryptography-Details.md) for complete technical specs.
+See [Cryptography Details](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Cryptography-Details) for complete technical specs.
 
 ---
 
@@ -184,7 +184,7 @@ LSB (Least Significant Bit) steganography with pseudo-random pixel ordering:
 3. Embed payload bits into LSBs of random pixels
 4. Result looks visually identical to original
 
-See [Steganography Techniques](Steganography-Techniques.md) for details.
+See [Steganography Techniques](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Steganography-Techniques) for details.
 
 ---
 
@@ -198,7 +198,7 @@ from stegvault import encrypt_data, embed_payload
 # Use in your code
 ```
 
-See [API Reference](API-Reference.md) for complete documentation.
+See [API Reference](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference) for complete documentation.
 
 ---
 
@@ -237,7 +237,7 @@ See [API Reference](API-Reference.md) for complete documentation.
 2. Try a different backup copy
 3. Verify image hasn't been edited
 
-See [Troubleshooting](Troubleshooting.md) for more.
+See [Troubleshooting](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting) for more.
 
 ---
 
@@ -378,7 +378,7 @@ See [ROADMAP.md](../ROADMAP.md) for timeline.
 - Bug reports
 - Security reviews
 
-See [Contributing Guidelines](../CONTRIBUTING.md).
+See [Contributing Guidelines](https://github.com/kalashnikxvxiii-collab/StegVault/CONTRIBUTING.md).
 
 ---
 
@@ -389,18 +389,18 @@ See [Contributing Guidelines](../CONTRIBUTING.md).
 - **Documentation**: Read the wiki
 - **Issues**: GitHub Issues for bugs
 - **Discussions**: GitHub Discussions for questions
-- **Security**: See [Vulnerability Disclosure](Vulnerability-Disclosure.md)
+- **Security**: See [Vulnerability Disclosure](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Vulnerability-Disclosure)
 
 ### Something not working?
 
-1. Check [Troubleshooting Guide](Troubleshooting.md)
+1. Check [Troubleshooting Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting)
 2. Review [Common Errors](Common-Errors.md)
 3. Search existing GitHub issues
 4. Open a new issue with details
 
 ## Next Steps
 
-- Try the [Quick Start Tutorial](Quick-Start-Tutorial.md)
-- Read [Security Best Practices](Security-Best-Practices.md)
-- Review [Known Limitations](Known-Limitations.md)
-- Check [Troubleshooting](Troubleshooting.md) if you have issues
+- Try the [Quick Start Tutorial](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Quick-Start-Tutorial)
+- Read [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
+- Review [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Known-Limitations)
+- Check [Troubleshooting](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting) if you have issues

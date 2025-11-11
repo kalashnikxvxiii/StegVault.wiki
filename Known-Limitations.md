@@ -393,7 +393,7 @@ Found a new limitation not listed here?
 
 ## Next Steps
 
-- Review [Security Model](Security-Model.md)
-- Read [Threat Model](Threat-Model.md)
-- Check [Security Best Practices](Security-Best-Practices.md)
-- See [FAQ](FAQ.md) for common questions
+- Review [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model)
+- Read [Threat Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Threat-Model)
+- Check [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
+- See [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ)) for common questions

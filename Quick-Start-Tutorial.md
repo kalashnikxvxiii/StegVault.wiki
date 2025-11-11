@@ -2,7 +2,7 @@ Get started with StegVault in 5 minutes! This tutorial walks you through creatin
 
 ## Prerequisites
 
-- StegVault installed (see [Installation Guide](Installation-Guide.md))
+- StegVault installed (see [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
 - A PNG or JPEG image file
 - Basic command-line familiarity
 
@@ -121,10 +121,10 @@ The password is permanently unrecoverable. There is no "password reset" by desig
 
 Now that you've mastered the basics:
 
-- Read [Security Best Practices](Security-Best-Practices.md)
-- Learn about [Choosing Cover Images](Choosing-Cover-Images.md)
-- Explore [Basic Usage Examples](Basic-Usage-Examples.md)
-- Understand the [Security Model](Security-Model.md)
+- Read [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
+- Learn about [Choosing Cover Images](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Choosing-Cover-Images)
+- Explore [Basic Usage Examples](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Basic-Usage-Examples)
+- Understand the [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model)
 
 ## Quick Reference
 
@@ -146,6 +146,6 @@ stegvault backup --help
 ## Troubleshooting
 
 If something goes wrong, see:
-- [Troubleshooting Guide](Troubleshooting.md)
-- [Common Errors](Common-Errors.md)
-- [FAQ](FAQ.md)
+- [Troubleshooting Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting)
+- [Common Errors](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Common-Errors)
+- [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))

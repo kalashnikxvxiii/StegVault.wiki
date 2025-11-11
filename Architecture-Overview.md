@@ -409,6 +409,6 @@ stegvault/
 ---
 
 For implementation details, see:
-- [Cryptography Details](Cryptography-Details.md)
-- [Steganography Techniques](Steganography-Techniques.md)
-- [Payload Format Specification](Payload-Format-Specification.md)
+- [Cryptography Details](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Cryptography-Details)
+- [Steganography Techniques](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Steganography-Techniques)
+- [Payload Format Specification](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Payload-Format-Specification)

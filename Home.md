@@ -9,38 +9,38 @@ StegVault is a secure password manager that uses steganography to hide encrypted
 ## Quick Links
 
 ### Getting Started
-- [Installation Guide](Installation-Guide.md)
-- [Quick Start Tutorial](Quick-Start-Tutorial.md)
-- [Basic Usage Examples](Basic-Usage-Examples.md)
+- [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
+- [Quick Start Tutorial](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Quick-Start-Tutorial)
+- [Basic Usage Examples](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Basic-Usage-Examples)
 
 ### User Guides
-- [Creating Backups](Creating-Backups.md)
-- [Restoring Passwords](Restoring-Passwords.md)
-- [Choosing Cover Images](Choosing-Cover-Images.md)
-- [Security Best Practices](Security-Best-Practices.md)
+- [Creating Backups](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Creating-Backups)
+- [Restoring Passwords](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Restoring-Passwords)
+- [Choosing Cover Images](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Choosing-Cover-Images)
+- [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
 
 ### Technical Documentation
-- [Architecture Overview](Architecture-Overview.md)
-- [Cryptography Details](Cryptography-Details.md)
-- [Steganography Techniques](Steganography-Techniques.md)
-- [Payload Format Specification](Payload-Format-Specification.md)
+- [Architecture Overview](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Architecture-Overview)
+- [Cryptography Details](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Cryptography-Details)
+- [Steganography Techniques](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Steganography-Techniques)
+- [Payload Format Specification](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Payload-Format-Specification)
 
 ### Development
-- [Developer Guide](Developer-Guide.md)
-- [API Reference](API-Reference.md)
-- [Testing Guide](Testing-Guide.md)
+- [Developer Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Developer-Guide)
+- [API Reference](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference)
+- [Testing Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Testing-Guide)
 - [Contributing Guidelines](../CONTRIBUTING.md)
 
 ### Security
-- [Security Model](Security-Model.md)
-- [Threat Model](Threat-Model.md)
-- [Known Limitations](Known-Limitations.md)
-- [Vulnerability Disclosure](Vulnerability-Disclosure.md)
+- [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model)
+- [Threat Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Threat-Model)
+- [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Known-Limitations)
+- [Vulnerability Disclosure](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Vulnerability-Disclosure)
 
 ### FAQ & Troubleshooting
-- [Frequently Asked Questions](FAQ.md)
-- [Troubleshooting Guide](Troubleshooting.md)
-- [Common Errors](Common-Errors.md)
+- [Frequently Asked Questions](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
+- [Troubleshooting Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting)
+- [Common Errors](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Common-Errors)
 
 ## Project Status
 

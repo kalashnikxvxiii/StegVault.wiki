@@ -22,7 +22,7 @@ Cause: AEAD authentication tag verification failed
 # Ensure no typos, check Caps Lock
 ```
 
-**See**: [Restoring Passwords](Restoring-Passwords.md#error-1-incorrect-passphrase)
+**See**: [Restoring Passwords](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Restoring-Passwords#error-1-incorrect-passphrase)
 
 ---
 

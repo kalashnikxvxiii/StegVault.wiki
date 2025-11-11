@@ -385,7 +385,7 @@ Does NOT reveal:
 
 ## Next Steps
 
-- Understand [Cryptography Details](Cryptography-Details.md)
-- Read [Steganography Techniques](Steganography-Techniques.md)
-- Review [Security Model](Security-Model.md)
-- See [API Reference](API-Reference.md) for implementation
+- Understand [Cryptography Details](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Cryptography-Details)
+- Read [Steganography Techniques](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Steganography-Techniques)
+- Review [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model)
+- See [API Reference](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference) for implementation

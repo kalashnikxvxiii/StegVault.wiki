@@ -350,7 +350,7 @@ For developers:
 
 ## Next Steps
 
-- Read [Payload Format Specification](Payload-Format-Specification.md)
-- Understand [Cryptography Details](Cryptography-Details.md)
-- Review [Security Model](Security-Model.md)
-- Learn about [Known Limitations](Known-Limitations.md)
+- Read [Payload Format Specification](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Payload-Format-Specification)
+- Understand [Cryptography Details](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Cryptography-Details)
+- Review [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model)
+- Learn about [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Known-Limitations)

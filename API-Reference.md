@@ -416,11 +416,11 @@ def main():
 # - check
 ```
 
-See [Quick Start Tutorial](Quick-Start-Tutorial.md) for CLI examples.
+See [Quick Start Tutorial](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Quick-Start-Tutorial) for CLI examples.
 
 ## Next Steps
 
-- Try [Basic Usage Examples](Basic-Usage-Examples.md)
-- Read [Developer Guide](Developer-Guide.md)
-- Review [Architecture Overview](Architecture-Overview.md)
-- Check [Testing Guide](Testing-Guide.md)
+- Try [Basic Usage Examples](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Basic-Usage-Examples)
+- Read [Developer Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Developer-Guide)
+- Review [Architecture Overview](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Architecture-Overview)
+- Check [Testing Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Testing-Guide)

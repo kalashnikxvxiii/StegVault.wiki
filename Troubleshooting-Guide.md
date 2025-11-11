@@ -563,9 +563,9 @@ Collect this information:
 ### Where to Ask
 
 1. **Check documentation**:
-   - [FAQ](FAQ.md)
-   - [Common Errors](Common-Errors.md)
-   - [Installation Guide](Installation-Guide.md)
+   - [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
+   - [Common Errors](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Common-Errors)
+   - [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
 
 2. **Search existing issues**:
    - GitHub Issues
@@ -578,7 +578,7 @@ Collect this information:
 
 ## Next Steps
 
-- Review [Common Errors](Common-Errors.md)
-- Check [FAQ](FAQ.md)
-- Read [Installation Guide](Installation-Guide.md)
-- See [Security Best Practices](Security-Best-Practices.md)
+- Review [Common Errors](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Common-Errors)
+- Check [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
+- Read [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
+- See [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)

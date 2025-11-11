@@ -236,13 +236,13 @@ rm -rf stegvault
 ## Next Steps
 
 After installation:
-1. Read the [Quick Start Tutorial](Quick-Start-Tutorial.md)
-2. Review [Security Best Practices](Security-Best-Practices.md)
-3. Try the [Basic Usage Examples](Basic-Usage-Examples.md)
+1. Read the [Quick Start Tutorial](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Quick-Start-Tutorial)
+2. Review [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
+3. Try the [Basic Usage Examples](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Basic-Usage-Examples)
 
 ## Getting Help
 
 If you encounter issues:
-- Check [Troubleshooting Guide](Troubleshooting.md)
-- Review [Common Errors](Common-Errors.md)
+- Check [Troubleshooting Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting)
+- Review [Common Errors](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Common-Errors)
 - Open an [issue](https://github.com/yourusername/stegvault/issues)

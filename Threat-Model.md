@@ -380,7 +380,7 @@ Documentation, warnings, best practices guidance.
 
 ## Next Steps
 
-- Review [Security Model](Security-Model.md)
-- Read [Known Limitations](Known-Limitations.md)
-- Check [Security Best Practices](Security-Best-Practices.md)
-- See [Vulnerability Disclosure](Vulnerability-Disclosure.md)
+- Review [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model)
+- Read [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Known-Limitations)
+- Check [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
+- See [Vulnerability Disclosure](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Vulnerability-Disclosure)

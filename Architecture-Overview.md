@@ -324,33 +324,6 @@ else:
 
 ### Core Layer
 
-1. **User Input → Application**: Validate all inputs (passphrases, file paths, entry data)
-2. **Application → Crypto**: Ensure proper parameter types and ranges
-3. **Crypto → Stego**: Validate payload size against capacity
-4. **Stego → File System**: Safe file operations, temp file cleanup
-
-### Data Validation
-
-- **Before Encryption**: Validate data size, check capacity
-- **After Decryption**: Verify magic header, AEAD tag
-- **During Entry Operations**: Key uniqueness, required fields
-
-## Error Handling Strategy
-
-### Controller Layer
-
-All controllers return structured results with success/error info:
-
-```python
-result = controller.load_vault(image_path, passphrase)
-if result.success:
-    vault = result.vault
-else:
-    print(f"Error: {result.error}")  # Human-readable message
-```
-
-### Core Layer
-
 Core modules raise specific exceptions:
 
 - `ValueError` - Invalid input parameters

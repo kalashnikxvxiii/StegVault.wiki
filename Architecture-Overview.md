@@ -251,7 +251,7 @@ def calculate_capacity(image) -> int:
 - `image_format.py` - Magic byte detection (PNG/JPEG/GIF/BMP)
 - `json_output.py` - JSON formatting for headless mode
 - `passphrase.py` - Passphrase from file/env/prompt
-- `updater.py` - Auto-update system (v0.7.6) - PyPI integration, version checking
+- `updater.py` - Auto-update system (v0.7.6-v0.7.8) - PyPI integration, WinError 32 fix, detached updates
 - `favorite_folders.py` - Favorite folders manager (v0.7.4) - TUI quick access
 
 ## Data Flow

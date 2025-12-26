@@ -1,10 +1,10 @@
-This document provides a technical overview of StegVault's architecture (v0.7.6).
+This document provides a technical overview of StegVault's architecture (v0.7.8).
 
 ## System Architecture
 
 ```
 ┌────────────────────────────────────────────────────────────────┐
-│                       StegVault System (v0.7.6)                │
+│                       StegVault System (v0.7.8)                │
 ├────────────────────────────────────────────────────────────────┤
 │                                                                │
 │  ┌───────────────────────────────────────────────────────┐     │
@@ -346,7 +346,7 @@ Each UI handles errors appropriately:
 
 ## Testing Architecture
 
-### Test Coverage (798 tests, 74%)
+### Test Coverage (994 tests, 79%)
 
 - **Unit Tests**: Test individual functions/classes
 - **Integration Tests**: Test module interactions

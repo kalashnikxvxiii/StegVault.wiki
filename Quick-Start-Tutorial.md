@@ -11,7 +11,7 @@ This tutorial covers **three interfaces**:
 
 ## Prerequisites
 
-- StegVault installed (see [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide))
+- StegVault installed (see [Installation Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Installation-Guide))
 - A PNG or JPEG image file
 - Basic terminal/command-line familiarity
 
@@ -247,10 +247,10 @@ Now that you've mastered the basics:
 - See [API Reference](API-Reference.md) for Application Layer controllers
 
 **For All Users**:
-- Read [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
-- Learn about [Choosing Cover Images](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Choosing-Cover-Images)
-- Review [Architecture Overview](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Architecture-Overview) for v0.6.1 features
-- Understand the [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model)
+- Read [Security Best Practices](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Best-Practices)
+- Learn about [Choosing Cover Images](https://github.com/kalashnikxvxiii/StegVault/wiki/Choosing-Cover-Images)
+- Review [Architecture Overview](https://github.com/kalashnikxvxiii/StegVault/wiki/Architecture-Overview) for v0.6.1 features
+- Understand the [Security Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Model)
 
 ## Quick Reference
 
@@ -295,6 +295,6 @@ stegvault gallery --help
 ## Troubleshooting
 
 If something goes wrong, see:
-- [Troubleshooting Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting)
-- [Common Errors](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Common-Errors)
-- [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
+- [Troubleshooting Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Troubleshooting)
+- [Common Errors](https://github.com/kalashnikxvxiii/StegVault/wiki/Common-Errors)
+- [FAQ](https://github.com/kalashnikxvxiii/StegVault/wiki/Frequently-Asked-Questions-(FAQ))

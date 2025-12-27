@@ -474,13 +474,13 @@ check_interval = 86400  # 24 hours
 - Multi-device support
 
 For implementation details, see:
-- [Cryptography Details](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Cryptography-Details)
-- [Steganography Techniques](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Steganography-Techniques)
-- [Payload Format Specification](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Payload-Format-Specification)
+- [Cryptography Details](https://github.com/kalashnikxvxiii/StegVault/wiki/Cryptography-Details)
+- [Steganography Techniques](https://github.com/kalashnikxvxiii/StegVault/wiki/Steganography-Techniques)
+- [Payload Format Specification](https://github.com/kalashnikxvxiii/StegVault/wiki/Payload-Format-Specification)
 
 ## See Also
 
-- [Developer Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Developer-Guide) - Setting up development environment
-- [API Reference](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference) - Complete API documentation
-- [Testing Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Testing-Guide) - Running and writing tests
-- [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model) - Security assumptions and guarantees
+- [Developer Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Developer-Guide) - Setting up development environment
+- [API Reference](https://github.com/kalashnikxvxiii/StegVault/wiki/API-Reference) - Complete API documentation
+- [Testing Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Testing-Guide) - Running and writing tests
+- [Security Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Model) - Security assumptions and guarantees

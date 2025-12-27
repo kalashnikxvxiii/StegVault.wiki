@@ -22,7 +22,7 @@ Cause: AEAD authentication tag verification failed
 # Ensure no typos, check Caps Lock
 ```
 
-**See**: [Restoring Passwords](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Restoring-Passwords#error-1-incorrect-passphrase)
+**See**: [Restoring Passwords](https://github.com/kalashnikxvxiii/StegVault/wiki/Restoring-Passwords#error-1-incorrect-passphrase)
 
 ---
 
@@ -46,7 +46,7 @@ Available: 75 bytes
 stegvault check -i your_image.png  # Check capacity first
 ```
 
-**See**: [Choosing Cover Images](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Choosing-Cover-Images#minimum-requirements)
+**See**: [Choosing Cover Images](https://github.com/kalashnikxvxiii/StegVault/wiki/Choosing-Cover-Images#minimum-requirements)
 
 ---
 
@@ -72,7 +72,7 @@ Found: [random bytes]
 # Try backup from different storage location
 ```
 
-**See**: [Troubleshooting](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting#invalid-magic-header)
+**See**: [Troubleshooting](https://github.com/kalashnikxvxiii/StegVault/wiki/Troubleshooting#invalid-magic-header)
 
 ---
 
@@ -177,7 +177,7 @@ pip install PyNaCl
 pip install -e .
 ```
 
-**See**: [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide#dependency-information)
+**See**: [Installation Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Installation-Guide#dependency-information)
 
 ---
 
@@ -199,7 +199,7 @@ pip install -e .
 stegvault --version
 ```
 
-**See**: [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
+**See**: [Installation Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Installation-Guide)
 
 ---
 
@@ -267,7 +267,7 @@ Continue anyway? [y/N]:
 # Example: "Correct-Horse-Battery-Staple-92!"
 ```
 
-**See**: [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices#passphrase-guidelines)
+**See**: [Security Best Practices](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Best-Practices#passphrase-guidelines)
 
 ---
 
@@ -290,7 +290,7 @@ convert photo.jpg photo.png
 stegvault backup -i photo.png -o backup.png
 ```
 
-**See**: [Choosing Cover Images](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Choosing-Cover-Images#format-selection)
+**See**: [Choosing Cover Images](https://github.com/kalashnikxvxiii/StegVault/wiki/Choosing-Cover-Images#format-selection)
 
 ---
 
@@ -473,8 +473,8 @@ Include:
 ### Where to Report
 
 - **Bugs**: GitHub Issues
-- **Security**: See [Vulnerability Disclosure](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Vulnerability-Disclosure)
-- **Questions**: GitHub Discussions or [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
+- **Security**: See [Vulnerability Disclosure](https://github.com/kalashnikxvxiii/StegVault/wiki/Vulnerability-Disclosure)
+- **Questions**: GitHub Discussions or [FAQ](https://github.com/kalashnikxvxiii/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
 
 ### Issue Template
 
@@ -520,7 +520,7 @@ stegvault backup -i cover.png -o backup.png
 
 ## Next Steps
 
-- Full solutions: [Troubleshooting Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting)
-- Common questions: [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
-- Installation help: [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
-- Usage help: [Quick Start Tutorial](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Quick-Start-Tutorial)
+- Full solutions: [Troubleshooting Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Troubleshooting)
+- Common questions: [FAQ](https://github.com/kalashnikxvxiii/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
+- Installation help: [Installation Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Installation-Guide)
+- Usage help: [Quick Start Tutorial](https://github.com/kalashnikxvxiii/StegVault/wiki/Quick-Start-Tutorial)

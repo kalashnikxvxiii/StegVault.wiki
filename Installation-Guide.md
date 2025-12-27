@@ -21,7 +21,7 @@ This is currently the primary installation method.
 # Download from https://www.python.org/downloads/
 
 # Clone repository
-git clone https://github.com/kalashnikxvxiii-collab/stegvault.git
+git clone https://github.com/kalashnikxvxiii/stegvault.git
 cd stegvault
 
 # Create virtual environment
@@ -47,7 +47,7 @@ stegvault --version
 brew install python@3.9
 
 # Clone repository
-git clone https://github.com/kalashnikxvxiii-collab/stegvault.git
+git clone https://github.com/kalashnikxvxiii/stegvault.git
 cd stegvault
 
 # Create virtual environment
@@ -74,7 +74,7 @@ sudo apt update
 sudo apt install python3.9 python3-pip python3-venv git
 
 # Clone repository
-git clone https://github.com/kalashnikxvxiii-collab/stegvault.git
+git clone https://github.com/kalashnikxvxiii/stegvault.git
 cd stegvault
 
 # Create virtual environment
@@ -270,13 +270,13 @@ rm -rf stegvault
 ## Next Steps
 
 After installation:
-1. Read the [Quick Start Tutorial](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Quick-Start-Tutorial)
-2. Review [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
-3. Try the [Basic Usage Examples](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Basic-Usage-Examples)
+1. Read the [Quick Start Tutorial](https://github.com/kalashnikxvxiii/StegVault/wiki/Quick-Start-Tutorial)
+2. Review [Security Best Practices](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Best-Practices)
+3. Try the [Basic Usage Examples](https://github.com/kalashnikxvxiii/StegVault/wiki/Basic-Usage-Examples)
 
 ## Getting Help
 
 If you encounter issues:
-- Check [Troubleshooting Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting)
-- Review [Common Errors](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Common-Errors)
+- Check [Troubleshooting Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Troubleshooting)
+- Review [Common Errors](https://github.com/kalashnikxvxiii/StegVault/wiki/Common-Errors)
 - Open an [issue](https://github.com/yourusername/stegvault/issues)

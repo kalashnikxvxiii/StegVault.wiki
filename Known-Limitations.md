@@ -375,7 +375,7 @@ Some limitations are by design:
 
 ## Future Improvements
 
-See [ROADMAP.md](https://github.com/kalashnikxvxiii-collab/StegVault/blob/main/ROADMAP.md) for planned enhancements:
+See [ROADMAP.md](https://github.com/kalashnikxvxiii/StegVault/blob/main/ROADMAP.md) for planned enhancements:
 
 - GUI application
 - Post-quantum cryptography
@@ -394,7 +394,7 @@ Found a new limitation not listed here?
 
 ## Next Steps
 
-- Review [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model)
-- Read [Threat Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Threat-Model)
-- Check [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
-- See [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ)) for common questions
+- Review [Security Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Model)
+- Read [Threat Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Threat-Model)
+- Check [Security Best Practices](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Best-Practices)
+- See [FAQ](https://github.com/kalashnikxvxiii/StegVault/wiki/Frequently-Asked-Questions-(FAQ)) for common questions

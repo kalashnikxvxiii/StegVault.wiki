@@ -1,5 +1,5 @@
-**Version**: v0.7.6
-**Last Updated**: 2025-12-17
+**Version**: v0.7.8
+**Last Updated**: 2025-12-26
 
 Welcome to the StegVault Terminal UI! This guide will help you get started with the full-featured terminal interface for managing your password vaults.
 
@@ -286,8 +286,8 @@ pip install --upgrade stegvault
 ## Additional Resources
 
 - **CLI Commands**: `stegvault vault --help`
-- **API Documentation**: See https://github.com/kalashnikxvxiii/StegVault/wiki/API-Reference
-- **Security Details**: See https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Model
+- **API Documentation**: See [wiki/API-Reference](https://github.com/kalashnikxvxiii/StegVault/wiki/API-Reference)
+- **Security Details**: See [wiki/Security-Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Model)
 - **Full Documentation**: https://github.com/kalashnikxvxiii/StegVault/wiki
 
 ---
@@ -296,6 +296,6 @@ pip install --upgrade stegvault
 
 - **Check Wiki**: Comprehensive documentation
 - **GitHub Issues**: Report bugs or request features
-- **FAQ**: https://github.com/kalashnikxvxiii/StegVault/wiki/Frequently-Asked-Questions-(FAQ)
+- **FAQ**: [wiki/FAQ](https://github.com/kalashnikxvxiii/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
 
 Thank you for using StegVault! 🔐🖼️

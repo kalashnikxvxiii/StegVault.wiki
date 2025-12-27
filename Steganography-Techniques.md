@@ -378,7 +378,7 @@ StegVault now supports **two steganography methods** with automatic format detec
 
 ## Next Steps
 
-- Read [Payload Format Specification](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Payload-Format-Specification)
-- Understand [Cryptography Details](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Cryptography-Details)
-- Review [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model)
-- Learn about [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Known-Limitations)
+- Read [Payload Format Specification](https://github.com/kalashnikxvxiii/StegVault/wiki/Payload-Format-Specification)
+- Understand [Cryptography Details](https://github.com/kalashnikxvxiii/StegVault/wiki/Cryptography-Details)
+- Review [Security Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Model)
+- Learn about [Known Limitations](https://github.com/kalashnikxvxiii/StegVault/wiki/Known-Limitations)

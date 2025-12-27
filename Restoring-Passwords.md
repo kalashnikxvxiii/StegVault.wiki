@@ -352,7 +352,7 @@ After successful recovery:
 
 ## Next Steps
 
-- Review [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
-- Understand [Common Errors](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Common-Errors)
-- Read about [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Known-Limitations)
-- Learn [Troubleshooting](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting) techniques
+- Review [Security Best Practices](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Best-Practices)
+- Understand [Common Errors](https://github.com/kalashnikxvxiii/StegVault/wiki/Common-Errors)
+- Read about [Known Limitations](https://github.com/kalashnikxvxiii/StegVault/wiki/Known-Limitations)
+- Learn [Troubleshooting](https://github.com/kalashnikxvxiii/StegVault/wiki/Troubleshooting) techniques

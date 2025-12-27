@@ -447,13 +447,13 @@ $ stegvault vault import -i ~/vaults/synced.png \
 
 ## Next Steps
 
-- Learn about [Creating Backups](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Creating-Backups) in detail
-- Read about [Restoring Passwords](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Restoring-Passwords)
-- Understand [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
-- Review [Troubleshooting Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Troubleshooting) for common issues
+- Learn about [Creating Backups](https://github.com/kalashnikxvxiii/StegVault/wiki/Creating-Backups) in detail
+- Read about [Restoring Passwords](https://github.com/kalashnikxvxiii/StegVault/wiki/Restoring-Passwords)
+- Understand [Security Best Practices](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Best-Practices)
+- Review [Troubleshooting Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Troubleshooting) for common issues
 
 ## See Also
 
-- [Quick Start Tutorial](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Quick-Start-Tutorial) - Step-by-step guide
+- [Quick Start Tutorial](https://github.com/kalashnikxvxiii/StegVault/wiki/Quick-Start-Tutorial) - Step-by-step guide
 - [CLI Reference](../README.md#usage) - Complete command reference
-- [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices) - Usage guidelines
+- [Security Best Practices](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Best-Practices) - Usage guidelines

@@ -16,7 +16,7 @@ StegVault's security architecture and design principles.
 
 ## Threat Model
 
-See [Threat Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Threat-Model) for detailed threat analysis.
+See [Threat Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Threat-Model) for detailed threat analysis.
 
 ### Assumed Attackers
 
@@ -280,7 +280,7 @@ Public Public Public Public  ENCRYPTED   MAC
 
 ## Vulnerability Disclosure
 
-See [Vulnerability Disclosure](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Vulnerability-Disclosure) for reporting security issues.
+See [Vulnerability Disclosure](https://github.com/kalashnikxvxiii/StegVault/wiki/Vulnerability-Disclosure) for reporting security issues.
 
 ## Compliance
 
@@ -296,7 +296,7 @@ None currently. Open source project, not certified.
 
 ## Limitations
 
-See [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Known-Limitations) for detailed discussion.
+See [Known Limitations](https://github.com/kalashnikxvxiii/StegVault/wiki/Known-Limitations) for detailed discussion.
 
 **Key limitations**:
 - Steganography is detectable
@@ -321,7 +321,7 @@ See [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki
 
 ## Next Steps
 
-- Read [Threat Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Threat-Model)
-- Review [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Known-Limitations)
-- Check [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
-- See [Vulnerability Disclosure](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Vulnerability-Disclosure)
+- Read [Threat Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Threat-Model)
+- Review [Known Limitations](https://github.com/kalashnikxvxiii/StegVault/wiki/Known-Limitations)
+- Check [Security Best Practices](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Best-Practices)
+- See [Vulnerability Disclosure](https://github.com/kalashnikxvxiii/StegVault/wiki/Vulnerability-Disclosure)

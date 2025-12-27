@@ -318,7 +318,7 @@ For developers and advanced users:
 
 ## Next Steps
 
-- Understand [Steganography Techniques](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Steganography-Techniques)
-- Review [Payload Format Specification](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Payload-Format-Specification)
-- Read [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model)
-- See [Threat Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Threat-Model)
+- Understand [Steganography Techniques](https://github.com/kalashnikxvxiii/StegVault/wiki/Steganography-Techniques)
+- Review [Payload Format Specification](https://github.com/kalashnikxvxiii/StegVault/wiki/Payload-Format-Specification)
+- Read [Security Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Model)
+- See [Threat Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Threat-Model)

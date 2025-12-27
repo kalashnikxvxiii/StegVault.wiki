@@ -921,14 +921,14 @@ Core modules raise specific exceptions:
 
 ---
 
-See [Quick Start Tutorial](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Quick-Start-Tutorial) for CLI examples.
+See [Quick Start Tutorial](https://github.com/kalashnikxvxiii/StegVault/wiki/Quick-Start-Tutorial) for CLI examples.
 
 ## Next Steps
 
-- Try [Basic Usage Examples](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Basic-Usage-Examples)
-- Read [Developer Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Developer-Guide) - Development setup
-- Review [Architecture Overview](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Architecture-Overview)
-- Check [Testing Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Testing-Guide) - Running tests
+- Try [Basic Usage Examples](https://github.com/kalashnikxvxiii/StegVault/wiki/Basic-Usage-Examples)
+- Read [Developer Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Developer-Guide) - Development setup
+- Review [Architecture Overview](https://github.com/kalashnikxvxiii/StegVault/wiki/Architecture-Overview)
+- Check [Testing Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Testing-Guide) - Running tests
 
 ## See Also
-- [Architecture Overview](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Architecture-Overview) - System architecture
+- [Architecture Overview](https://github.com/kalashnikxvxiii/StegVault/wiki/Architecture-Overview) - System architecture

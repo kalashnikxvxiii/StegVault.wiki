@@ -286,9 +286,9 @@ pip install --upgrade stegvault
 ## Additional Resources
 
 - **CLI Commands**: `stegvault vault --help`
-- **API Documentation**: See https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference
-- **Security Details**: See https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model
-- **Full Documentation**: https://github.com/kalashnikxvxiii-collab/StegVault/wiki
+- **API Documentation**: See https://github.com/kalashnikxvxiii/StegVault/wiki/API-Reference
+- **Security Details**: See https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Model
+- **Full Documentation**: https://github.com/kalashnikxvxiii/StegVault/wiki
 
 ---
 
@@ -296,6 +296,6 @@ pip install --upgrade stegvault
 
 - **Check Wiki**: Comprehensive documentation
 - **GitHub Issues**: Report bugs or request features
-- **FAQ**: https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ)
+- **FAQ**: https://github.com/kalashnikxvxiii/StegVault/wiki/Frequently-Asked-Questions-(FAQ)
 
 Thank you for using StegVault! 🔐🖼️

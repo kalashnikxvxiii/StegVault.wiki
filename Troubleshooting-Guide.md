@@ -15,7 +15,7 @@ ERROR: Could not find a version that satisfies the requirement stegvault
 **Solution**:
 ```bash
 # Clone and install from source
-git clone https://github.com/kalashnikxvxiii-collab/StegVault.git
+git clone https://github.com/kalashnikxvxiii/StegVault.git
 cd StegVault
 pip install -e .
 ```
@@ -563,9 +563,9 @@ Collect this information:
 ### Where to Ask
 
 1. **Check documentation**:
-   - [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
-   - [Common Errors](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Common-Errors)
-   - [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
+   - [FAQ](https://github.com/kalashnikxvxiii/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
+   - [Common Errors](https://github.com/kalashnikxvxiii/StegVault/wiki/Common-Errors)
+   - [Installation Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Installation-Guide)
 
 2. **Search existing issues**:
    - GitHub Issues
@@ -578,7 +578,7 @@ Collect this information:
 
 ## Next Steps
 
-- Review [Common Errors](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Common-Errors)
-- Check [FAQ](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
-- Read [Installation Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Installation-Guide)
-- See [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
+- Review [Common Errors](https://github.com/kalashnikxvxiii/StegVault/wiki/Common-Errors)
+- Check [FAQ](https://github.com/kalashnikxvxiii/StegVault/wiki/Frequently-Asked-Questions-(FAQ))
+- Read [Installation Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Installation-Guide)
+- See [Security Best Practices](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Best-Practices)

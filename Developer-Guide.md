@@ -17,7 +17,7 @@ Complete guide for developers contributing to StegVault or integrating it into o
 
 ```bash
 # Clone repository
-git clone https://github.com/kalashnikxvxiii-collab/StegVault.git
+git clone https://github.com/kalashnikxvxiii/StegVault.git
 cd StegVault
 
 # Create virtual environment
@@ -641,10 +641,10 @@ Follow [Semantic Versioning](https://semver.org/):
 
 ### Documentation
 
-- [Architecture Overview](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Architecture-Overview) - System architecture
-- [API Reference](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference) - Complete API documentation
-- [Testing Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Testing-Guide) - Comprehensive testing guide
-- [Security Model](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Model) - Security assumptions
+- [Architecture Overview](https://github.com/kalashnikxvxiii/StegVault/wiki/Architecture-Overview) - System architecture
+- [API Reference](https://github.com/kalashnikxvxiii/StegVault/wiki/API-Reference) - Complete API documentation
+- [Testing Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Testing-Guide) - Comprehensive testing guide
+- [Security Model](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Model) - Security assumptions
 
 ### External Resources
 
@@ -662,9 +662,9 @@ Follow [Semantic Versioning](https://semver.org/):
 
 ## Getting Help
 
-- **Discussions**: [GitHub Discussions](https://github.com/kalashnikxvxiii-collab/stegvault/discussions)
-- **Issues**: [Issue Tracker](https://github.com/kalashnikxvxiii-collab/stegvault/issues)
-- **Wiki**: [GitHub Wiki](https://github.com/kalashnikxvxiii-collab/stegvault/wiki)
+- **Discussions**: [GitHub Discussions](https://github.com/kalashnikxvxiii/stegvault/discussions)
+- **Issues**: [Issue Tracker](https://github.com/kalashnikxvxiii/stegvault/issues)
+- **Wiki**: [GitHub Wiki](https://github.com/kalashnikxvxiii/stegvault/wiki)
 
 ## License
 
@@ -672,7 +672,7 @@ StegVault is released under the MIT License. See [LICENSE](../LICENSE) for detai
 
 ## Next Steps
 
-- Review [API Reference](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/API-Reference)
-- Read [Testing Guide](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Testing-Guide)
-- Check [Architecture Overview](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Architecture-Overview)
-- See [Contributing Guidelines](https://github.com/kalashnikxvxiii-collab/StegVault/blob/main/CONTRIBUTING.md)
+- Review [API Reference](https://github.com/kalashnikxvxiii/StegVault/wiki/API-Reference)
+- Read [Testing Guide](https://github.com/kalashnikxvxiii/StegVault/wiki/Testing-Guide)
+- Check [Architecture Overview](https://github.com/kalashnikxvxiii/StegVault/wiki/Architecture-Overview)
+- See [Contributing Guidelines](https://github.com/kalashnikxvxiii/StegVault/blob/main/CONTRIBUTING.md)

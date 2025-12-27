@@ -320,7 +320,7 @@ echo "Cover image ready: $OUTPUT_COVER"
 
 ## Next Steps
 
-- Read [Creating Backups](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Creating-Backups)
-- Review [Security Best Practices](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Security-Best-Practices)
-- Understand [Steganography Techniques](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Steganography-Techniques)
-- Learn about [Known Limitations](https://github.com/kalashnikxvxiii-collab/StegVault/wiki/Known-Limitations)
+- Read [Creating Backups](https://github.com/kalashnikxvxiii/StegVault/wiki/Creating-Backups)
+- Review [Security Best Practices](https://github.com/kalashnikxvxiii/StegVault/wiki/Security-Best-Practices)
+- Understand [Steganography Techniques](https://github.com/kalashnikxvxiii/StegVault/wiki/Steganography-Techniques)
+- Learn about [Known Limitations](https://github.com/kalashnikxvxiii/StegVault/wiki/Known-Limitations)
